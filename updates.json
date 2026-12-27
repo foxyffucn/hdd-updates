@@ -2,6 +2,15 @@
   "format": "hdd-update-feed-v1",
   "patches": [
     {
+      "id": "hdd-offline-086-fairy-live-process-guard",
+      "requires": "hdd-offline-085-fairy-factory-version-alignment",
+      "title": "Patch 086 // FAIRY LIVE PROCESS DETECTION",
+      "notes": "Fix the Fairy-running safety guard when HDD starts Fairy through its embedded Python. Prevent module updates over an active Fairy. All personal data and Fairy code remain unchanged.",
+      "url": "https://foxyffucn.github.io/hdd-updates/patches/hdd-offline-086-fairy-live-process-guard.zip",
+      "sha256": "b2f4341a2ade1e1b4a124f07521b0d877550b29c0f2f4166b9f5de3ca3a1c81b",
+      "size_bytes": 3010
+    },
+    {
       "id": "hdd-offline-085-fairy-factory-version-alignment",
       "requires": "hdd-offline-084-fairy-english-factory-output",
       "title": "Patch 085 // FAIRY FACTORY 1.0.3 ALIGNMENT",
