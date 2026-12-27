@@ -2,6 +2,16 @@
   "format": "hdd-fairy-update-feed-v1",
   "updates": [
     {
+      "id": "fairy-module-003-settings-dialog-foreground",
+      "requires": "1.0.3",
+      "version": "1.0.4",
+      "title": "Fairy 1.0.4 - Settings window focus fix",
+      "notes": "Fix configuration subpanels hidden behind the gear hub in fullscreen and Corner. Restore usable modal focus; no user data, voice profiles or API keys are changed.",
+      "url": "https://foxyffucn.github.io/hdd-updates/fairy/fairy-module-003-settings-dialog-foreground.zip",
+      "sha256": "3e91d61dc4530c415bbac83e53c5f559753a217c5bc3ef7984fc56bff43c2dd6",
+      "size_bytes": 15589
+    },
+    {
       "id": "fairy-module-002-english-voice-factory-default",
       "requires": "1.0.2",
       "version": "1.0.3",
