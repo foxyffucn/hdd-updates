@@ -2,6 +2,16 @@
   "format": "hdd-fairy-update-feed-v1",
   "updates": [
     {
+      "id": "fairy-module-005-desktop-autopilot-beta",
+      "requires": "1.0.5",
+      "version": "1.0.6",
+      "title": "Fairy 1.0.6 - Local Desktop Autopilot Beta",
+      "notes": "Desktop icon organizer: scan Explorer positions, preview safe category/name layout, explicit local approval, protected backup and Undo. Voice commands only open review. No cloud service, no file moves or deletions. Apply requires Computer Control enabled.",
+      "url": "https://foxyffucn.github.io/hdd-updates/fairy/fairy-module-005-desktop-autopilot-beta.zip",
+      "sha256": "a351805e70c46209f1c77e9321e98fc9c98a915a88154e027dc03a5a3726f50e",
+      "size_bytes": 17636
+    },
+    {
       "id": "fairy-module-004-provider-contrast-and-sfx-labels",
       "requires": "1.0.4",
       "version": "1.0.5",
