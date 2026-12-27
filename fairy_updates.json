@@ -2,6 +2,16 @@
   "format": "hdd-fairy-update-feed-v1",
   "updates": [
     {
+      "id": "fairy-module-008-autopilot-compact-grid",
+      "requires": "1.0.8",
+      "version": "1.0.9",
+      "title": "Fairy 1.0.9 - Truly organized desktop icons",
+      "notes": "Replace sparse-slot icon permutation with a compact Windows Explorer grid. Organize 79 icons into contiguous category blocks, with category separators where space allows. Read native Shell icon spacing, stay inside monitor work area, preserve preview, consent, protected Undo, no file operations.",
+      "url": "https://foxyffucn.github.io/hdd-updates/fairy/fairy-module-008-autopilot-compact-grid.zip",
+      "sha256": "bf033a9b0d32e839d9027052db5739b21d9105c8d8e025339d4f87aff0dc85a7",
+      "size_bytes": 13310
+    },
+    {
       "id": "fairy-module-007-autopilot-visual-preview",
       "requires": "1.0.7",
       "version": "1.0.8",
