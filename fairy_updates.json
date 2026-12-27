@@ -2,6 +2,16 @@
   "format": "hdd-fairy-update-feed-v1",
   "updates": [
     {
+      "id": "fairy-module-007-autopilot-visual-preview",
+      "requires": "1.0.7",
+      "version": "1.0.8",
+      "title": "Fairy 1.0.8 - Visual Desktop Autopilot",
+      "notes": "Replace the raw desktop icon coordinate list with an easy side-by-side schematic before and after preview. Hover icons for names, choose organization style and approve locally. No icons or files move automatically. Existing permissions, backups and Undo stay enforced.",
+      "url": "https://foxyffucn.github.io/hdd-updates/fairy/fairy-module-007-autopilot-visual-preview.zip",
+      "sha256": "50b22a92bc38f5c5a33c22d250b0ac058289de8c619d0b1c0b34da3f4e576108",
+      "size_bytes": 7121
+    },
+    {
       "id": "fairy-module-006-desktop-autopilot-stdin-hotfix",
       "requires": "1.0.6",
       "version": "1.0.7",
