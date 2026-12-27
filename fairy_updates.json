@@ -2,6 +2,16 @@
   "format": "hdd-fairy-update-feed-v1",
   "updates": [
     {
+      "id": "fairy-module-006-desktop-autopilot-stdin-hotfix",
+      "requires": "1.0.6",
+      "version": "1.0.7",
+      "title": "Fairy 1.0.7 - Autopilot reliability hotfix",
+      "notes": "Desktop icon plans transmitted via local stdin rather than Windows command-line. Corrects PowerShell 5.1 JSON arrays, improves guarded stale-layout checks and rollback. Preview and explicit permission remain mandatory.",
+      "url": "https://foxyffucn.github.io/hdd-updates/fairy/fairy-module-006-desktop-autopilot-stdin-hotfix.zip",
+      "sha256": "9c640bbd3fc4ae9392d87de588ef54f3ebc1e2dc58a74d3c4261fcc66386b082",
+      "size_bytes": 6633
+    },
+    {
       "id": "fairy-module-005-desktop-autopilot-beta",
       "requires": "1.0.5",
       "version": "1.0.6",
