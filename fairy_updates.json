@@ -2,6 +2,16 @@
   "format": "hdd-fairy-update-feed-v1",
   "updates": [
     {
+      "id": "fairy-module-004-provider-contrast-and-sfx-labels",
+      "requires": "1.0.4",
+      "version": "1.0.5",
+      "title": "Fairy 1.0.5 - Provider contrast and sound labels",
+      "notes": "Restore readable dark provider tabs and forms; preserve provider-specific styling; display interface sound and volume labels across English, Portuguese and Spanish. Existing saved API keys, identities and settings are untouched.",
+      "url": "https://foxyffucn.github.io/hdd-updates/fairy/fairy-module-004-provider-contrast-and-sfx-labels.zip",
+      "sha256": "3d6d5a0fa0b0df9797d629c253f77b484a80302c2bd7a5e1e10eaa0330654c60",
+      "size_bytes": 13918
+    },
+    {
       "id": "fairy-module-003-settings-dialog-foreground",
       "requires": "1.0.3",
       "version": "1.0.4",
