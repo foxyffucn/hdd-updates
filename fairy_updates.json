@@ -2,6 +2,16 @@
   "format": "hdd-fairy-update-feed-v1",
   "updates": [
     {
+      "id": "fairy-module-009-voice-trust-v3",
+      "requires": "1.0.9",
+      "version": "1.0.10",
+      "title": "Fairy 1.0.10 - Voice Trust V3",
+      "notes": "New local CAM++ and WeSpeaker speaker verification, frozen AS-Norm public cohort, weighted acoustic evidence, independent CPU runtime. Open Voice Trust and click Prepare to install verified dependencies/models, then enroll five natural speech samples. Previous profiles preserved; no personal voice data included. Voice identification is probabilistic, not secure authentication.",
+      "url": "https://foxyffucn.github.io/hdd-updates/fairy/fairy-module-009-voice-trust-v3.zip",
+      "sha256": "2b6ac7b9a2e454050ec9e65d5ae7b11c4291fce487866f72371e0719976ae978",
+      "size_bytes": 63138
+    },
+    {
       "id": "fairy-module-008-autopilot-compact-grid",
       "requires": "1.0.8",
       "version": "1.0.9",
