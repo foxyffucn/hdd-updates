@@ -2,6 +2,16 @@
   "format": "hdd-fairy-update-feed-v1",
   "updates": [
     {
+      "id": "fairy-module-011-verified-address-and-noise-indicator",
+      "requires": "1.0.11",
+      "version": "1.0.12",
+      "title": "Fairy 1.0.12 - Verified address and noise indicator",
+      "notes": "Address verified Master requests reliably at the beginning of alternating replies. The voice indicator now reflects the last recognized utterance rather than raw microphone evaluations, preventing empty audio from overwriting it. Voice Trust V3 model, thresholds, user profiles and visitor restrictions remain unchanged.",
+      "url": "https://foxyffucn.github.io/hdd-updates/fairy/fairy-module-011-verified-address-and-noise-indicator.zip",
+      "sha256": "06cccd5f127a9928dae82711d93f85ad6d035d97fb7e1d341f684f11fdd79170",
+      "size_bytes": 13909
+    },
+    {
       "id": "fairy-module-010-localization-and-update-awareness",
       "requires": "1.0.10",
       "version": "1.0.11",
