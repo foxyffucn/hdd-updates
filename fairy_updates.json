@@ -2,6 +2,16 @@
   "format": "hdd-fairy-update-feed-v1",
   "updates": [
     {
+      "id": "fairy-module-010-localization-and-update-awareness",
+      "requires": "1.0.10",
+      "version": "1.0.11",
+      "title": "Fairy 1.0.11 - Voice Trust language and update awareness",
+      "notes": "Complete Voice Trust V3 English, Brazilian Portuguese and Spanish localization. Prefer Master at the start of verified conversational addresses. Read the official H.D.D. and Fairy update catalogs, detect compatible releases and installed changes, show a notice, and explain changelogs during the next verified conversation. No automatic downloads or installations.",
+      "url": "https://foxyffucn.github.io/hdd-updates/fairy/fairy-module-010-localization-and-update-awareness.zip",
+      "sha256": "3c4cda5901aeddbe02eb88bb5239be8df381e8b58a4e07b8122dfb0e31afb68a",
+      "size_bytes": 30155
+    },
+    {
       "id": "fairy-module-009-voice-trust-v3",
       "requires": "1.0.9",
       "version": "1.0.10",
