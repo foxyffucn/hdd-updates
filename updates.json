@@ -2,6 +2,15 @@
   "format": "hdd-update-feed-v1",
   "patches": [
     {
+      "id": "hdd-offline-088-fairy-factory-1013-alignment",
+      "requires": "hdd-offline-087-fairy-autostart-reliability",
+      "title": "Patch 088 - Fairy 1.0.13 factory baseline",
+      "notes": "Integrate all signed Fairy module updates through 1.0.13 into the clean factory package. New Fairy installations and factory reinstalls start at the current module version without downloading historical patches. Existing Fairy user data and installations are not modified.",
+      "url": "https://foxyffucn.github.io/hdd-updates/patches/hdd-offline-088-fairy-factory-1013-alignment.zip",
+      "sha256": "94df17722b870c045f27b61368a3a1408e13492b5704f8014c85793162ca23be",
+      "size_bytes": 9134242
+    },
+    {
       "id": "hdd-offline-087-fairy-autostart-reliability",
       "requires": "hdd-offline-086-fairy-live-process-guard",
       "title": "Patch 087 - Fairy startup reliability",
