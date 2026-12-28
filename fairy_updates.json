@@ -2,6 +2,16 @@
   "format": "hdd-fairy-update-feed-v1",
   "updates": [
     {
+      "id": "fairy-module-012-desktop-voice-and-update-reliability",
+      "requires": "1.0.12",
+      "version": "1.0.13",
+      "title": "Fairy 1.0.13 - Desktop and voice reliability",
+      "notes": "Organize desktop icons by voice with an animated approval preview, verified Unicode-safe positioning and reversible layouts. Improve multilingual speech recognition speed, ignore insufficient ambient fragments, reduce voice gain, recover the Windows tray, and show localized pending-update bubbles in first person. Voice Trust V3 criteria and private data remain unchanged.",
+      "url": "https://foxyffucn.github.io/hdd-updates/fairy/fairy-module-012-desktop-voice-and-update-reliability.zip",
+      "sha256": "ed96cfb6160e8ceccdb8b2f5076d3ad39fcb84530347615cd767f52484b4b7f7",
+      "size_bytes": 67488
+    },
+    {
       "id": "fairy-module-011-verified-address-and-noise-indicator",
       "requires": "1.0.11",
       "version": "1.0.12",

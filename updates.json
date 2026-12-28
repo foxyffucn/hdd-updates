@@ -2,6 +2,15 @@
   "format": "hdd-update-feed-v1",
   "patches": [
     {
+      "id": "hdd-offline-087-fairy-autostart-reliability",
+      "requires": "hdd-offline-086-fairy-live-process-guard",
+      "title": "Patch 087 - Fairy startup reliability",
+      "notes": "Start Fairy through the official launcher with the native Windows graphical backend, explicit command execution and a local startup status log. Preserve existing startup preferences and keep H.D.D. and Fairy separate.",
+      "url": "https://foxyffucn.github.io/hdd-updates/patches/hdd-offline-087-fairy-autostart-reliability.zip",
+      "sha256": "ec6c0f87c6eac50a38b399f5af1c0098efbf784ddad7bb8b5899f31fa8649a50",
+      "size_bytes": 3381
+    },
+    {
       "id": "hdd-offline-086-fairy-live-process-guard",
       "requires": "hdd-offline-085-fairy-factory-version-alignment",
       "title": "Patch 086 // FAIRY LIVE PROCESS DETECTION",
